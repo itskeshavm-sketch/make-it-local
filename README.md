@@ -141,9 +141,10 @@ drops only that field on the next attempt — no repeated broken combinations:
 | `401 / 403` | stops immediately, reports the auth problem |
 | network down / timeout | raises, so your `fallback()` takes over |
 
-## Used by
+## The same pattern elsewhere
 
-The same pattern powers these projects:
+These projects were built with the same local-first, BYOK approach. They do not
+import this toolkit — the shared thing is the design, not a dependency:
 
 - [hush](https://github.com/itskeshavm-sketch/hush) — E2E encrypted messaging
 - [VyaparTrack](https://github.com/itskeshavm-sketch/vyapartrack) — WhatsApp shop ledger
